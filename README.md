@@ -9,15 +9,17 @@ note (max 8 words). English, 51 characters total.
 
 ## Entry
 
-> **Glacial. My Wi-Fi moves like a glacier on vacation.**
+> **Sloth. My Wi-Fi hangs upside down, thinking about it.**
 
-- Word: `Glacial.` — 8 characters
-- Note: `My Wi-Fi moves like a glacier on vacation.` — 8 words, 42 characters
-- Total: 51 characters (limit 180)
+- Word: `Sloth.` — 6 characters
+- Note: `My Wi-Fi hangs upside down, thinking about it.` — 8 words, 46 characters
+- Total: 53 characters (limit 180)
 
-Why it works: a glacier is the slowest thing that still technically moves,
-and putting it "on vacation" makes the slowness feel deliberate and smug —
-instant image, zero filler, clean humor. No generic "buffering" cliche.
+Why it works: a sloth hangs upside down and takes its time over
+literally everything, so "thinking about it" makes the Wi-Fi feel
+like it is deliberating on purpose — instant image, zero filler,
+clean humor. Headword checked against the live field: 0 entries
+start with "Sloth". No generic "buffering" cliche.
 
 ## Run
 
