@@ -25,7 +25,9 @@ instant image, zero filler, clean humor. No generic "buffering" cliche.
 python3 main.py
 ```
 
-Stdlib only, no dependencies. Prints exactly one line: the entry.
+Stdlib only, no dependencies. Writes the entry to `/output/entry.txt`
+(the artifact the make.fun program/v1 harness grades) and prints the same
+single line to stdout.
 
 ## Bounty
 
